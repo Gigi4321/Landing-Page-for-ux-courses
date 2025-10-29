@@ -1,0 +1,806 @@
+/*mobile*/
+
+@media screen and (max-width: 450px) {
+  section#lastest-articles {
+    padding: 60px 24px;
+    .container {
+      .flex-box {
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+
+        & > .left {
+          .title {
+            width: 100%;
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 24px;
+            margin-bottom: 24px;
+            h2 {
+              font-size: 42px;
+              font-weight: 900;
+              color: rgb(0, 0, 0);
+            }
+            span {
+              display: none;
+            }
+          }
+
+          article {
+            background-color: #000000;
+            .article-holder {
+              background-color: white;
+              position: relative;
+              top: -2px;
+              left: -2px;
+              transition: all 0.3s;
+              padding: 24px;
+              margin-bottom: 24px;
+              border: 4px solid black;
+              width: 100%;
+              display: flex;
+              flex-direction: column;
+              gap: 16px;
+
+              .left {
+                .img-container {
+                  position: relative;
+                  span {
+                    padding: 4px 8px;
+                    transform: rotate(12deg);
+                    border: 2px black solid;
+                    font-size: 12px;
+                    background-color: red;
+                    color: white;
+                    position: absolute;
+                    top: -4px;
+                    right: -2px;
+                  }
+                  .img-span-one {
+                    background-color: #95bfff;
+                  }
+                  .img-span-two {
+                    background-color: #e1bbff;
+                  }
+                  .img-span-three {
+                    background-color: #ff9ea3;
+                  }
+                }
+              }
+              .right {
+                & > span {
+                  padding: 4px 8px;
+                  box-shadow: var(--shadow-style-2px);
+                  border: 2px black solid;
+                  font-size: 12px;
+                  background-color: yellow;
+                  color: rgb(0, 0, 0);
+                  margin-bottom: 12px;
+                }
+                span.one {
+                  background-color: #297fff;
+                }
+                span.two {
+                  background-color: #a449ef;
+                }
+                span.three {
+                  background-color: #fd2a35;
+                }
+                h4 {
+                  font-size: 19px;
+                  font-weight: 700;
+                  margin-bottom: 6px;
+                  margin-top: 16px;
+                }
+                p {
+                  font-size: 15px;
+                  font-weight: 400;
+                  color: rgb(87, 87, 87);
+                  margin-bottom: 12px;
+                }
+                .bottom {
+                  display: flex;
+                  flex-wrap: wrap;
+                  gap: 2px;
+                  span {
+                    width: 100%;
+                    font-size: 14px;
+                    font-weight: 600;
+                  }
+                  span:last-child {
+                    color: red;
+                  }
+                }
+              }
+            }
+            .article-holder:hover {
+              left: -6px;
+              top: -6px;
+            }
+            .article-holder.one:hover h4 {
+              color: #297fff;
+            }
+            .article-holder.two:hover h4 {
+              color: #a449ef;
+            }
+            .article-holder.three:hover h4 {
+              color: #fd2a35;
+            }
+          }
+          /* article:hover{
+            transform: translate(-4px,-4px);
+          } */
+          .btn-container {
+            width: fit-content;
+            margin: auto;
+            background-color: rgb(0, 0, 0);
+            margin-top: 32px;
+
+            button {
+              position: relative;
+              top: -6px;
+              left: -6px;
+              padding: 14px 28px;
+              background-color: black;
+              font-size: 14px;
+              font-weight: 700;
+              color: white;
+              border: 3px;
+              transition: all 0.3s;
+            }
+            button:hover {
+              top: 0;
+              left: 0;
+            }
+          }
+        }
+        & > .right {
+          & > .top {
+            margin-bottom: 32px;
+            padding: 24px;
+            border: 4px solid black;
+            box-shadow: var(--shadow-style-6px);
+            h3 {
+              margin-bottom: 16px;
+              font-size: 23px;
+              font-weight: 900;
+            }
+            .text-holder {
+              display: flex;
+
+              span {
+                font-size: 27px;
+                font-weight: 900;
+                color: #fd2a35;
+                margin-right: 12px;
+              }
+              & > .left {
+                h5 {
+                  font-size: 14px;
+                  font-weight: 500;
+                  margin-bottom: 4px;
+                }
+                p {
+                  transition: all 0.3s;
+                  color: rgb(80, 80, 80);
+                  margin-bottom: 16px;
+                }
+              }
+            }
+            .one:hover {
+              .left {
+                h5 {
+                  color: #fd2a35;
+                  transition: all 0.3s;
+                }
+              }
+            }
+
+            .two {
+              span {
+                color: #297fff !important;
+              }
+            }
+            .two:hover {
+              h5 {
+                color: #297fff !important;
+              }
+            }
+
+            .three {
+              span {
+                color: #a449ef !important;
+              }
+            }
+            .three:hover {
+              h5 {
+                color: #a449ef !important;
+              }
+            }
+          }
+          & > .bottom {
+            border: 4px solid black;
+            box-shadow: var(--shadow-style-6px);
+            padding: 24px;
+            h3 {
+              font-size: 23px;
+              font-weight: 900;
+              margin-bottom: 16px;
+            }
+            .span-container {
+              background-color: #000000;
+              margin-bottom: 12px;
+
+              span {
+                display: block;
+                background-color: cadetblue;
+                padding: 10px 12px;
+                border: 2px solid black;
+                font-size: 12px;
+                font-weight: 700;
+                position: relative;
+                top: 0;
+                left: 0;
+                transition: all 0.3s;
+              }
+              span:hover {
+                top: -6px;
+                left: -6px;
+              }
+              
+            }
+            .span-container:nth-of-type(1) span {
+              background-color: #fef9c2;
+            }
+            .span-container:nth-of-type(1):hover span {
+              background-color: #ffef44;
+            }
+            .span-container:nth-of-type(2) span {
+              background-color: #ddfbe7;
+            }
+            .span-container:nth-of-type(2):hover span {
+              background-color: #4dff88;
+            }
+            .span-container:nth-of-type(3) span {
+              background-color: #ddf3fb;
+            }
+            .span-container:nth-of-type(3):hover span {
+              background-color: #45cdff;
+            }
+            .span-container:nth-of-type(4) span {
+              background-color: #fee7f4;
+            }
+            .span-container:nth-of-type(4):hover span {
+              background-color: #ff53b5;
+            }
+            .span-container:nth-of-type(5) span {
+              background-color: #fbe6e6;
+            }
+            .span-container:nth-of-type(5):hover span {
+              background-color: #ff4949;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+/* شاشات متوسطة */
+@media screen and (min-width: 451px) {
+  section#lastest-articles {
+    padding: 60px 32px;
+    .container {
+      .flex-box {
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+        align-items: start;
+
+        & > .left {
+          .title {
+            width: 100%;
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 24px;
+            margin-bottom: 48px;
+            h2 {
+              font-size: 42px;
+              font-weight: 900;
+              color: rgb(0, 0, 0);
+            }
+            span {
+              width: fit-content;
+              transform: rotate(3deg);
+              height: fit-content;
+              padding: 12px 24px;
+              border: 2px solid black;
+              box-shadow: var(--shadow-style-6px);
+              font-size: 16px;
+              font-weight: 700;
+              color: white;
+              background-color: black;
+              line-height: 100%;
+            }
+          }
+          article {
+            background-color: #000000;
+            .article-holder {
+              background-color: white;
+              position: relative;
+              top: 0;
+              left: 0;
+              transition: all 0.3s;
+              padding: 32px;
+              margin-bottom: 24px;
+              border: 4px solid black;
+              width: 100%;
+              display: flex;
+              flex-direction: column;
+              gap: 16px;
+
+              .left {
+                .img-container {
+                  position: relative;
+                  width: 40%;
+                  span {
+                    padding: 8px 16px;
+                    transform: rotate(12deg);
+                    border: 2px black solid;
+                    font-size: 14px;
+                    background-color: red;
+                    color: white;
+                    position: absolute;
+                    top: -4px;
+                    right: -2px;
+                  }
+                  .img-span-one {
+                    background-color: #95bfff;
+                  }
+                  .img-span-two {
+                    background-color: #e1bbff;
+                  }
+                  .img-span-three {
+                    background-color: #ff9ea3;
+                  }
+                }
+              }
+
+              .right {
+                & > span {
+                  padding: 8px 16px;
+                  box-shadow: var(--shadow-style-4px);
+                  border: 2px black solid;
+                  font-size: 15px;
+                  background-color: yellow;
+                  color: rgb(0, 0, 0);
+                  font-size: 14px;
+                  font-weight: 600;
+                }
+                span.one {
+                  background-color: #297fff;
+                }
+                span.two {
+                  background-color: #a449ef;
+                }
+                span.three {
+                  background-color: #fd2a35;
+                }
+                h4 {
+                  font-size: 24px;
+                  font-weight: 700;
+                  margin-bottom: 6px;
+                  margin-top: 16px;
+                  transition: all 0.3s;
+                }
+                p {
+                  font-size: 18px;
+                  font-weight: 400;
+                  color: rgb(87, 87, 87);
+                  margin-bottom: 12px;
+                }
+                .bottom {
+                  display: flex;
+                  flex-wrap: wrap;
+                  row-gap: 12px;
+                  align-content: space-between;
+                  span {
+                    width: 50%;
+
+                    font-size: 14px;
+                    font-weight: 700;
+                  }
+                  span:last-child {
+                    color: red;
+                  }
+                }
+              }
+            }
+            .article-holder:hover {
+              top: -6px;
+              left: -6px;
+            }
+            .article-holder.one:hover h4 {
+              color: #297fff;
+            }
+            .article-holder.two:hover h4 {
+              color: #a449ef;
+            }
+            .article-holder.three:hover h4 {
+              color: #fd2a35;
+            }
+          }
+
+          .btn-container {
+            width: fit-content;
+            margin: auto;
+            background-color: rgb(0, 0, 0);
+            margin-top: 32px;
+
+            button {
+              position: relative;
+              top: -6px;
+              left: -6px;
+              padding: 24px 32px;
+              background-color: black;
+              font-size: 20px;
+              font-weight: 700;
+              color: white;
+              border: 3px;
+              transition: all 0.3s;
+            }
+            button:hover {
+              top: 0;
+              left: 0;
+            }
+          }
+        }
+        & > .right {
+          width: 100%;
+          & > .top {
+            width: 100%;
+            margin-bottom: 32px;
+            padding: 32px;
+            border: 4px solid black;
+            box-shadow: var(--shadow-style-6px);
+            h3 {
+              margin-bottom: 16px;
+              font-size: 26px;
+              font-weight: 800;
+            }
+            .text-holder {
+              display: flex;
+
+              span {
+                font-size: 32px;
+                font-weight: 900;
+                color: #fd2a35;
+                margin-right: 12px;
+              }
+              & > .left {
+                h5 {
+                  font-size: 20px;
+                  font-weight: 500;
+                  margin-bottom: 4px;
+                }
+                p {
+                  color: rgb(80, 80, 80);
+                  margin-bottom: 18px;
+                }
+              }
+            }
+            .one:hover {
+              .left {
+                h5 {
+                  color: #fd2a35;
+                  transition: all 0.3s;
+                }
+              }
+            }
+
+            .two {
+              span {
+                color: #297fff !important;
+              }
+            }
+            .two:hover {
+              h5 {
+                color: #297fff !important;
+              }
+            }
+
+            .three {
+              span {
+                color: #a449ef !important;
+              }
+            }
+            .three:hover {
+              h5 {
+                color: #a449ef !important;
+              }
+            }
+          }
+
+          & > .bottom {
+            border: 4px solid black;
+            box-shadow: var(--shadow-style-6px);
+            padding: 32px;
+            h3 {
+              font-size: 26px;
+              font-weight: 900;
+              margin-bottom: 16px;
+            }
+            .span-container {
+              background-color: #000000;
+              margin-bottom: 12px;
+
+              span {
+                display: block;
+                background-color: cadetblue;
+                padding: 12px 16px;
+                border: 2px solid black;
+                font-size: 15px;
+                font-weight: 700;
+                position: relative;
+                top: 0;
+                left: 0;
+                transition: all 0.3s;
+              }
+
+              span:hover {
+                top: -6px;
+                left: -6px;
+              }
+            }
+
+            .span-container:nth-of-type(1) span {
+              background-color: #fef9c2;
+            }
+            .span-container:nth-of-type(1):hover span {
+              background-color: #ffef44;
+            }
+            .span-container:nth-of-type(2) span {
+              background-color: #ddfbe7;
+            }
+            .span-container:nth-of-type(2):hover span {
+              background-color: #4dff88;
+            }
+            .span-container:nth-of-type(3) span {
+              background-color: #ddf3fb;
+            }
+            .span-container:nth-of-type(3):hover span {
+              background-color: #45cdff;
+            }
+            .span-container:nth-of-type(4) span {
+              background-color: #fee7f4;
+            }
+            .span-container:nth-of-type(4):hover span {
+              background-color: #ff53b5;
+            }
+            .span-container:nth-of-type(5) span {
+              background-color: #fbe6e6;
+            }
+            .span-container:nth-of-type(5):hover span {
+              background-color: #ff4949;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+/* لابتوب و ديسكتوب */
+@media screen and (min-width: 1000px) {
+  section#lastest-articles {
+    padding: 100px 32px;
+    .container {
+      .flex-box {
+        display: flex;
+        flex-direction: row;
+        align-items: start;
+
+        & > .left {
+          width: 70%;
+
+          article {
+            background-color: #000000;
+            position: relative;
+
+            .article-holder {
+              transition: all 0.3s;
+              position: relative;
+              left: 0;
+              top: 0;
+              background-color: rgb(255, 255, 255);
+              padding: 32px;
+              margin-bottom: 24px;
+              border: 4px solid black;
+              width: 100%;
+              display: flex;
+              flex-direction: row;
+              gap: 24px;
+
+              .left {
+                width: 50%;
+                .img-container {
+                  position: relative;
+                  width: 100%;
+                  span {
+                    padding: 6px 12px;
+                    transform: rotate(12deg);
+                    border: 2px black solid;
+                    font-size: 12px;
+                    font-weight: 600;
+                    background-color: red;
+                    color: white;
+                    position: absolute;
+                    top: -4px;
+                    right: -2px;
+                  }
+                }
+              }
+              .right {
+                & > span {
+                  padding: 8px 16px;
+                  box-shadow: var(--shadow-style-4px);
+                  border: 2px black solid;
+                  font-size: 15px;
+                  background-color: yellow;
+                  color: rgb(0, 0, 0);
+                  font-size: 14px;
+                  font-weight: 600;
+                }
+                & > span.two {
+                  background-color: #7cf0a7;
+                }
+                & > span.three {
+                  background-color: #fea4d5;
+                }
+                h4 {
+                  font-size: 24px;
+                  font-weight: 700;
+                  margin-bottom: 6px;
+                  margin-top: 24px;
+                }
+                p {
+                  font-size: 18px;
+                  font-weight: 400;
+                  color: rgb(87, 87, 87);
+                  margin-bottom: 24px;
+                }
+                .bottom {
+                  display: flex;
+                  flex-wrap: nowrap;
+                  justify-content: space-between;
+                  span {
+                    width: 25%;
+                    font-size: 14px;
+                    font-weight: 700;
+                    text-wrap: nowrap;
+                    width: fit-content;
+                  }
+                  span::last-child {
+                    color: red;
+                  }
+                }
+              }
+            }
+            .article-holder:hover {
+              top: -6px;
+              left: -6px;
+            }
+          }
+
+          .btn-container {
+            width: fit-content;
+            margin: auto;
+            background-color: rgb(0, 0, 0);
+            margin-top: 32px;
+
+            button {
+              position: relative;
+              top: -6px;
+              left: -6px;
+              padding: 24px 32px;
+              background-color: black;
+              font-size: 20px;
+              font-weight: 700;
+              color: white;
+              border: 3px;
+              transition: all 0.3s;
+            }
+            button:hover {
+              top: 0;
+              left: 0;
+            }
+          }
+        }
+        & > .right {
+          position: sticky;
+          top: 10%;
+
+          width: 40%;
+          & > .top {
+            width: 100%;
+            margin-bottom: 32px;
+            padding: 32px;
+            border: 4px solid black;
+            box-shadow: var(--shadow-style-6px);
+            h3 {
+              margin-bottom: 16px;
+              font-size: 26px;
+              font-weight: 800;
+            }
+            .text-holder {
+              display: flex;
+
+              span {
+                font-size: 32px;
+                font-weight: 900;
+                color: #fd2a35;
+                margin-right: 12px;
+              }
+              & > .left {
+                h5 {
+                  font-size: 20px;
+                  font-weight: 500;
+                  margin-bottom: 4px;
+                }
+                p {
+                  color: rgb(80, 80, 80);
+                  margin-bottom: 18px;
+                }
+              }
+            }
+            .two {
+              span {
+                color: #297fff !important;
+              }
+            }
+            .three {
+              span {
+                color: #a449ef !important;
+              }
+            }
+          }
+          & > .bottom {
+            border: 4px solid black;
+            box-shadow: var(--shadow-style-6px);
+            padding: 32px;
+            h3 {
+              font-size: 26px;
+              font-weight: 900;
+              margin-bottom: 16px;
+            }
+            .span-container {
+              background-color: #000000;
+              margin-bottom: 12px;
+
+              span {
+                display: block;
+
+                padding: 12px 16px;
+                border: 2px solid black;
+                font-size: 15px;
+                font-weight: 700;
+                position: relative;
+                top: 0;
+                left: 0;
+                transition: all 0.3s;
+              }
+              span:hover {
+                top: -6px;
+                left: -6px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

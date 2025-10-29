@@ -1,0 +1,87 @@
+/* start of global properties */
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Exo", sans-serif;
+}
+body::selection {
+  background-color: #ffd05a;
+}
+*,
+*::after,
+*::before,
+li {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --shadow-style-6px: 6px 6px 0 black;
+  --shadow-style-4px: 4px 4px 0 black;
+  --shadow-style-2px: 2px 2px 0 black;
+}
+ul,
+ol {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+table {
+  border-collapse: collapse;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+  
+/* end of global properties */
+/*****************************/
+header {
+  padding: 12px;
+  position: fixed;
+  z-index: 999;
+  top: 0;
+  right: 0;
+  left: 0;
+  .header-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    .logo {
+      p {
+        font-weight: 800;
+        color: #000;
+        span {
+          color: #f97200;
+        }
+      }
+    }
+  }
+}
+
+/* ! start of media query */
+
+/*mobile*/
+@media screen and (max-width: 450px) {
+ 
+ 
+}
+
+/* شاشات متوسطة */
+@media screen and (min-width: 451px) {
+ 
+}
+
+
+
+/* لابتوب و ديسكتوب */
+@media screen and (min-width: 1000px) {
+ 
+}
+
