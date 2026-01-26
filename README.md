@@ -32,8 +32,16 @@ images/
 	icons/
 webfonts/
 ```
-## Landing Page Image 
-![App Screenshot](<img width="1920" height="7027" alt="image" src="https://github.com/user-attachments/assets/37819572-574a-43f2-8897-0ef119045feb" />)
+## Landing Page Image
+
+<p align="center">
+  <img 
+    src="https://github.com/user-attachments/assets/37819572-574a-43f2-8897-0ef119045feb"
+    width="350"
+    alt="Landing Page UI Design"
+  />
+</p>
+
 
 
 ## How to Use
