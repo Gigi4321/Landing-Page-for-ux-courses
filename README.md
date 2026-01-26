@@ -1,4 +1,3 @@
-<img width="1920" height="7027" alt="image" src="https://github.com/user-attachments/assets/d9b1f8d7-cd37-4a5d-a55c-a83d0a948895" /># Landing Page for UX Courses
 
 A clean, responsive landing page template for promoting UX courses and resources. This project is a static HTML/CSS site intended as a lightweight starting point for designers and front-end developers who want a polished marketing page for UX training or course catalogs.
 
@@ -34,7 +33,8 @@ images/
 webfonts/
 ```
 ## Landing Page Image 
-![Uploading image.png…]()
+![App Screenshot](<img width="1920" height="7027" alt="image" src="https://github.com/user-attachments/assets/37819572-574a-43f2-8897-0ef119045feb" />
+)
 
 
 ## How to Use
